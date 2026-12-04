@@ -783,7 +783,7 @@
  },
  {
   "code": "BR-51",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Pflichtangaben nach EN 16931",
   "applies_to": {
    "xrechnung": false,
@@ -2551,7 +2551,7 @@
  },
  {
   "code": "BR-DE-17",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2585,7 +2585,7 @@
  },
  {
   "code": "BR-DE-19",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2602,7 +2602,7 @@
  },
  {
   "code": "BR-DE-20",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2619,7 +2619,7 @@
  },
  {
   "code": "BR-DE-21",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2755,7 +2755,7 @@
  },
  {
   "code": "BR-DE-26",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2772,7 +2772,7 @@
  },
  {
   "code": "BR-DE-27",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -2789,7 +2789,7 @@
  },
  {
   "code": "BR-DE-28",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Deutsche Regeln der XRechnung",
   "applies_to": {
    "xrechnung": true,
@@ -3350,7 +3350,7 @@
  },
  {
   "code": "BR-DEX-02",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "XRechnung Extension",
   "applies_to": {
    "xrechnung": true,
@@ -3571,7 +3571,7 @@
  },
  {
   "code": "BR-DEX-15",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "XRechnung Extension",
   "applies_to": {
    "xrechnung": true,
@@ -4574,7 +4574,7 @@
  },
  {
   "code": "BR-TMP-4",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Übergangsregeln",
   "applies_to": {
    "xrechnung": true,
@@ -4591,7 +4591,7 @@
  },
  {
   "code": "BR-TMP-5",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Übergangsregeln",
   "applies_to": {
    "xrechnung": true,
@@ -4608,7 +4608,7 @@
  },
  {
   "code": "BR-TMP-6",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Übergangsregeln",
   "applies_to": {
    "xrechnung": true,
@@ -4625,7 +4625,7 @@
  },
  {
   "code": "BR-TMP-7",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Übergangsregeln",
   "applies_to": {
    "xrechnung": true,
@@ -5169,7 +5169,7 @@
  },
  {
   "code": "PEPPOL-EN16931-R120",
-  "severity": "warnung",
+  "severity": "warning",
   "group": "Peppol-Regeln",
   "applies_to": {
    "xrechnung": true,
